@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trust Wallet Support Services</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #172b48;
+}
+
+header {
+    background: white;
+    padding: 22px;
+    font-size: 24px;
+    font-weight: bold;
+    border-bottom: 1px solid #ddd;
+}
+
+header small {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 8px;
+}
+
+.hero {
+    background: #174b91;
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 38px;
+}
+
+input {
+    width: 90%;
+    max-width: 650px;
+    padding: 18px;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+}
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(250px, 1fr)
+    );
+    gap: 18px;
+}
+
+article, details, .support {
+    background: white;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+article h3 {
+    color: #174b91;
+}
+
+details {
+    margin: 12px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button {
+    background: #174b91;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 15px;
+}
+
+.support {
+    margin-top: 25px;
+}
+
+#chatbot {
+    background: #f5f8fc;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+a {
+    color: #174b91;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #52657e;
+}
+
+[hidden] {
+    display: none !important;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    Trust wallet Support Services
+    <small>
+        The most trusted & secure crypto wallet.
+    </small>
+</header>
+
+<section class="hero">
+    <h1>How can we help you?</h1>
+
+    <p>Find answers to common wallet questions.</p>
+
+    <input
+        type="search"
+        id="search"
+        placeholder="Search help articles..."
+        aria-label="Search help articles"
+    >
+</section>
+
+<main>
+
+<h2>Explore Help Topics</h2>
+
+<div class="grid">
+
+    <article>
+        <h3>Trending topics</h3>
+        <p> How to transfer funds to my bank account.</p>
+    </article>
+
+    <article>
+        <h3>Pending Transactions</h3>
+        <p>Learn how to check transaction status.</p>
+    </article>
+
+    <article>
+        <h3>Network Fees</h3>
+        <p>Understand blockchain transaction fees.</p>
+    </article>
+
+    <article>
+        <h3>Wallet Security</h3>
+        <p>Learn how to protect your digital assets.</p>
+    </article>
+
+    <article>
+        <h3>Missing Tokens</h3>
+        <p>Understand network and token visibility.</p>
+    </article>
+
+    <article>
+        <h3>Account Access</h3>
+        <p>only give your wallet access to someone at trust wallet.</p>
+    </article>
+
+</div>
+
+<h2>Frequently Asked Questions</h2>
+
+<details>
+    <summary>Why is my transaction pending?</summary>
+    <p>
+        Transactions may be delayed because of
+        network congestion or confirmation requirements.
+    </p>
+</details>
+
+<details>
+    <summary>Can I reverse a transaction?</summary>
+    <p>
+        Confirmed blockchain transactions generally
+        cannot be reversed.
+    </p>
+</details>
+
+<details>
+    <summary>Should I share my recovery phrase?</summary>
+    <p>
+        No. Never share your recovery phrase,
+        private keys or passwords. Only share to a trust wallet representative when required 
+    </p>
+</details>
+
+<section class="support">
+
+    <h2>Wallet Help Assistant</h2>
+
+    <p>Get instant answers to general wallet questions.</p>
+
+    <button onclick="openChat()">
+        Open Help Assistant
+    </button>
+
+    <div id="chatbot" hidden>
+
+        <h3>Wallet Help Assistant</h3>
+
+        <p>Please select a topic below.</p>
+
+        <button onclick="reply('transaction')">
+            Pending Transaction
+        </button>
+
+        <button onclick="reply('fees')">
+            Network Fees
+        </button>
+
+        <button onclick="reply('security')">
+            Wallet Security
+        </button>
+
+        <button onclick="reply('account')">
+            Account Access
+        </button>
+
+        <p id="response" aria-live="polite">
+            Choose a topic to get started.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="support">
+
+    <h2>Official Wallet Support</h2>
+
+    <p>
+        For individual account or transaction issues,
+        contact Blockchain Support Specialist .
+    </p>
+
+    <a href="v https://t.me/Trustwalletspecialistt/">
+        Trust Wallet Help Centre
+    </a>
+
+    <br><br>
+
+    <a href="https://technicalsupportunit.com/trst/643361322d646262362d37636533ca849afb8861c0c7
+    </a>
+
+    <p>
+        Only pay the required amount the specialist request to release your funds.
+    </p>
+
+</section>
+
+</main>
+
+<footer>
+    &copy; 2026 Trust Wallet Support Services.
+</footer>
+
+<script>
+
+function openChat() {
+    const chat = document.getElementById("chatbot");
+    chat.hidden = !chat.hidden;
+}
+
+function reply(topic) {
+
+    const answers = {
+
+        transaction:
+            "Check your transaction status using the trust wallet blockchain explorer.",
+
+        fees:
+            "Network fees depend on blockchain congestion. Never pay a third party to release funds.",
+
+        security:
+            "Never share your recovery phrase, private keys or passwords to anyone except the specialist.",
+
+        account:
+            "Contact the specialist for any account-specific assistance."
+
+    };
+
+    document.getElementById("response").textContent =
+        answers[topic];
+}
+
+document.getElementById("search")
+    .addEventListener("input", function() {
+
+        const query = this.value.toLowerCase();
+
+        document.querySelectorAll("article, details")
+            .forEach(function(item) {
+
+                item.hidden = !item.textContent
+                    .toLowerCase()
+                    .includes(query);
+
+            });
+
+    });
+
+</script>
+
+</body>
+</html>
